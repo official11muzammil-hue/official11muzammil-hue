@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Muzammil
 
-<!--
-**official11muzammil-hue/official11muzammil-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on practical web projects and keep notes on the small utilities that save time during front-end and design work.
 
-Here are some ideas to get you started:
+## Tools I use
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Cleaning up CSS
+
+When a stylesheet grows messy, I first format it so I can read it, then minify the production copy to trim unnecessary whitespace. The [CSS Minifier & Formatter on ToolNexus](https://toolnexus.org/tools/css-minifier-formatter/) handles both steps in the browser, which is handy for a quick check before committing a smaller file.
+
+### Turning raster images into vectors
+
+For logos and simple illustrations, a vector version scales cleanly for different sizes. I use the [Image Vectorizer on ToolNexus](https://toolnexus.org/tools/image-vectorizer/) to convert a raster image toward a scalable format instead of redrawing it from scratch.
+
+## What I care about
+
+- Readable code before optimization
+- Smaller, faster pages
+- Graphics that stay sharp at any size
